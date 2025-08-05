@@ -1,0 +1,44 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.vietduc.utils</groupId>
+  <artifactId>left-pad</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+  <name>left-pad</name>
+  <description>Left pad utility for Java</description>
+  <url>https://github.com/VietDucc/LeftPad</url>
+
+  <licenses>
+    <license>
+      <name>The MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+
+  <scm>
+    <url>https://github.com/VietDucc/LeftPad</url>
+    <connection>scm:git:git://github.com/VietDucc/LeftPad.git</connection>
+    <developerConnection>scm:git:ssh://github.com:VietDucc/LeftPad.git</developerConnection>
+  </scm>
+
+  <developers>
+    <developer>
+      <id>vietducc</id>
+      <name>Viet Duc</name>
+      <email>vietduc39779@gmail.com
+      </email>
+    </developer>
+  </developers>
+
+  <dependencies>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>3.8.1</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+</project>
